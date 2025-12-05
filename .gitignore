@@ -1,1 +1,24 @@
+# Python
+*.pyc
 __pycache__/
+*.pyo
+*.pyd
+
+# Django
+db.sqlite3
+media/
+staticfiles/
+
+# Environment files
+.env
+.env.*
+!*.example
+
+# VSCode
+.vscode/
+
+# DevContainers
+.devcontainer/
+
+# OS files
+.DS_Store
